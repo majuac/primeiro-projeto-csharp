@@ -1,0 +1,4 @@
+# Pasta interna do Visual Studio
+.vs/
+bin/
+obj/
